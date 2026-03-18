@@ -20,12 +20,12 @@
 
 ---
 
-## 📂 Project Structure# color-cryptography
-Secure image encryption system using color channel manipulation and pixel-based encoding techniques
-mn.py # Main encryption logic
-hello.py # Helper / test script
-encrypted.png # Sample encrypted output
-i.ipynb # Experiment notebook
+
+## 📂 Project Structure
+- **mn.py**         : Main encryption logic  
+- **hello.py**      : Helper and testing script  
+- **encrypted.png** : Sample encrypted output image  
+- **i.ipynb**       : Experimental notebook  
 
 
 ---
